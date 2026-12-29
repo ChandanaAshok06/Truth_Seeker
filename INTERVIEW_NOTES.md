@@ -1,7 +1,7 @@
 # Truth Seeker: interview notes
 
 ## 30-second pitch
-"Truth Seeker checks a news claim against live headlines. I started with a text classifier that scored very high, then found it was relying on publisher fingerprints. So I changed the design: evidence from news sources decides the verdict, and the classifier is only a secondary signal."
+"Truth Seeker checks a news claim against live headlines. I started with a text classifier that scored very high, then a code review with an AI assistant showed it was relying on publisher fingerprints. So I changed the design: evidence from news sources decides the verdict, and the classifier is only a secondary signal."
 
 ## Flow
 claim → input check → news search → similarity filter → support/contradict model → verdict
