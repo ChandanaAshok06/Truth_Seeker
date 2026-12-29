@@ -9,4 +9,4 @@ bert_results/
 venv/
 .env
 __pycache__/
-*.log
+*.log.pytest_cache/

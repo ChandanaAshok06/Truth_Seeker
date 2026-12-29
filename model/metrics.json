@@ -1,0 +1,18 @@
+{
+  "with_source_marks": {
+    "test_size": 7720,
+    "accuracy": 0.987,
+    "f1": 0.9883
+  },
+  "source_marks_removed": {
+    "test_size": 7708,
+    "accuracy": 0.9827,
+    "f1": 0.9844
+  },
+  "liar_claims": {
+    "test_size": 6489,
+    "accuracy": 0.4646,
+    "f1": 0.2762,
+    "majority_baseline": 0.5623
+  }
+}
